@@ -41,4 +41,5 @@
 ## 📬 Контакты и обратная связь
 
 - **Баги и идеи:** через вкладку **Issues** в нужном репозитории
+- **Telegram:** [@vitalab_dev](https://t.me/vitalab_dev)
 - **Email:** [vitalab.dev@gmail.com](mailto:vitalab.dev@gmail.com)
