@@ -1,12 +1,44 @@
-# vitalab-dev
+# 👋 Привет, я vitalab-dev
 
-Лёгкие офлайн-приложения для Android на **Kotlin**, **Jetpack Compose** и **Material 3** — без рекламы, трекеров и лишних разрешений.
+Делаю лёгкие, быстрые и приватные **офлайн-приложения для Android** на **Kotlin**, **Jetpack Compose** и **Material 3** — без рекламы, трекеров и лишних разрешений.
 
-## Приложения
+<p align="left">
+  <img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android" />
+  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin" />
+  <img src="https://img.shields.io/badge/Jetpack_Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white" alt="Jetpack Compose" />
+  <img src="https://img.shields.io/badge/Material_3-6750A4?style=flat-square" alt="Material 3" />
+  <img src="https://img.shields.io/badge/Offline--First-100%25-2ea44f?style=flat-square" alt="100% Offline" />
+  <img src="https://img.shields.io/badge/License-MIT-blue?style=flat-square" alt="MIT License" />
+</p>
 
-- **[AuPlayer](https://github.com/vitalab-dev/auplayer-app)** — офлайн-плеер аудиокниг и аудиофайлов (`dev.vitalab.auplayer`, без `INTERNET`, MIT) · [Releases](https://github.com/vitalab-dev/auplayer-app/releases) · [Политика](https://vitalab-dev.github.io/auplayer-privacy/)
-- **[AirPlayer](https://github.com/vitalab-dev/airplayer-app)** — неоморфный офлайн-аудиоплеер с 5-полосным эквалайзером, таймером сна и виджетами (`dev.vitalab.airplayer`, без `INTERNET`, MIT) · [Releases](https://github.com/vitalab-dev/airplayer-app/releases) · [Политика](https://vitalab-dev.github.io/airplayer-privacy/)
+---
 
-## Контакты
+## 📱 Мои приложения
 
-- Email: `vitalab.dev@gmail.com`
+| Приложение | Особенности | Android / Вес | Ссылки |
+| :--- | :--- | :--- | :--- |
+| **[AuPlayer](https://github.com/vitalab-dev/auplayer-app)** | Офлайн-плеер аудиокниг и аудиофайлов: MediaStore + SAF, папки/подпапки, плейлисты и бэкапы `.m3u` / `.json` | Android 7+<br>~3,9 МБ | [Скачать](https://github.com/vitalab-dev/auplayer-app/releases) · [Политика](https://vitalab-dev.github.io/auplayer-privacy/) |
+| **[AirPlayer](https://github.com/vitalab-dev/airplayer-app)** | Неоморфный офлайн-аудиоплеер: 5-полосный эквалайзер, Bass/Bass+, таймер сна, виджеты 4×1/4×2/4×3, бэкап JSON | Android 10+<br>~6,9 МБ | [Скачать](https://github.com/vitalab-dev/airplayer-app/releases) · [Политика](https://vitalab-dev.github.io/airplayer-privacy/) |
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/vitalab-dev/auplayer-app/main/screenshots/02-player-light.jpg" width="23%" alt="AuPlayer — светлая тема" />
+  <img src="https://raw.githubusercontent.com/vitalab-dev/auplayer-app/main/screenshots/05-player-dark.jpg" width="23%" alt="AuPlayer — тёмная тема" />
+  <img src="https://raw.githubusercontent.com/vitalab-dev/airplayer-app/main/screenshots/02-player-light.jpg" width="23%" alt="AirPlayer — светлая тема" />
+  <img src="https://raw.githubusercontent.com/vitalab-dev/airplayer-app/main/screenshots/05-player-dark.jpg" width="23%" alt="AirPlayer — тёмная тема" />
+</p>
+
+---
+
+## 🔒 Принципы всех проектов
+
+- **100% офлайн** — разрешение `INTERNET` отсутствует в манифесте
+- **Никакой рекламы и аналитики** — без Firebase, трекеров и телеметрии
+- **Прозрачные релизы** — подписанные APK через GitHub Actions и файл `SHA256SUMS` к каждому релизу
+- **Удобные обновления** — оба приложения можно добавить в **Obtainium** по ссылке на репозиторий
+
+---
+
+## 📬 Контакты и обратная связь
+
+- **Баги и идеи:** через вкладку **Issues** в нужном репозитории
+- **Email:** [vitalab.dev@gmail.com](mailto:vitalab.dev@gmail.com)
