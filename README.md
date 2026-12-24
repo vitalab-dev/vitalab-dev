@@ -22,12 +22,12 @@
 | **[SnapClean](https://github.com/vitalab-dev/SnapClean-app)** | Офлайн-менеджер и автоочистка временных скриншотов: таймеры, безопасное удаление `MediaStore`, оверлей и EN/RU | Android 10+<br>~4,21 МБ | [Скачать](https://github.com/vitalab-dev/SnapClean-app/releases) · [Политика](https://vitalab-dev.github.io/snapclean-privacy/) |
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/vitalab-dev/auplayer-app/main/screenshots/02-player-light.jpg" width="23%" alt="AuPlayer — светлая тема" />
-  <img src="https://raw.githubusercontent.com/vitalab-dev/auplayer-app/main/screenshots/05-player-dark.jpg" width="23%" alt="AuPlayer — тёмная тема" />
-  <img src="https://raw.githubusercontent.com/vitalab-dev/airplayer-app/main/screenshots/02-player-light.jpg" width="23%" alt="AirPlayer — светлая тема" />
-  <img src="https://raw.githubusercontent.com/vitalab-dev/airplayer-app/main/screenshots/05-player-dark.jpg" width="23%" alt="AirPlayer — тёмная тема" />
-    <img src="https://raw.githubusercontent.com/vitalab-dev/SnapClean-app/main/screenshots/01-main-light.jpg" width="23%" alt="SnapClean — светлая тема" />
-  <img src="https://raw.githubusercontent.com/vitalab-dev/SnapClean-app/main/screenshots/04-main-dark.jpg" width="23%" alt="SnapClean — тёмная тема" />
+  <img src="https://raw.githubusercontent.com/vitalab-dev/auplayer-app/main/screenshots/02-player-light.jpg" width="15%" alt="AuPlayer — светлая тема" />
+  <img src="https://raw.githubusercontent.com/vitalab-dev/auplayer-app/main/screenshots/05-player-dark.jpg" width="15%" alt="AuPlayer — тёмная тема" />
+  <img src="https://raw.githubusercontent.com/vitalab-dev/airplayer-app/main/screenshots/02-player-light.jpg" width="15%" alt="AirPlayer — светлая тема" />
+  <img src="https://raw.githubusercontent.com/vitalab-dev/airplayer-app/main/screenshots/05-player-dark.jpg" width="15%" alt="AirPlayer — тёмная тема" />
+    <img src="https://raw.githubusercontent.com/vitalab-dev/SnapClean-app/main/screenshots/01-main-light.jpg" width="15%" alt="SnapClean — светлая тема" />
+  <img src="https://raw.githubusercontent.com/vitalab-dev/SnapClean-app/main/screenshots/04-main-dark.jpg" width="15%" alt="SnapClean — тёмная тема" />
 </p>
 
 ---
