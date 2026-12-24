@@ -19,7 +19,7 @@
 | :--- | :--- | :--- | :--- |
 | **[AuPlayer](https://github.com/vitalab-dev/auplayer-app)** | Офлайн-плеер аудиокниг и аудиофайлов: MediaStore + SAF, папки/подпапки, плейлисты и бэкапы `.m3u` / `.json` | Android 7+<br>~3,9 МБ | [Скачать](https://github.com/vitalab-dev/auplayer-app/releases) · [Политика](https://vitalab-dev.github.io/auplayer-privacy/) |
 | **[AirPlayer](https://github.com/vitalab-dev/airplayer-app)** | Неоморфный офлайн-аудиоплеер: 5-полосный эквалайзер, Bass/Bass+, таймер сна, виджеты 4×1/4×2/4×3, бэкап JSON | Android 10+<br>~6,9 МБ | [Скачать](https://github.com/vitalab-dev/airplayer-app/releases) · [Политика](https://vitalab-dev.github.io/airplayer-privacy/) |
-| **[SnapClean](https://github.com/vitalab-dev/SnapClean-app)** | Офлайн-менеджер и автоочистка временных скриншотов: таймеры, безопасное удаление `MediaStore`, оверлей и EN/RU | Android 10+ | [Скачать](https://github.com/vitalab-dev/SnapClean-app/releases) · [Политика](https://vitalab-dev.github.io/snapclean-privacy/) |
+| **[SnapClean](https://github.com/vitalab-dev/SnapClean-app)** | Офлайн-менеджер и автоочистка временных скриншотов: таймеры, безопасное удаление `MediaStore`, оверлей и EN/RU | Android 10+<br>~4,21 МБ | [Скачать](https://github.com/vitalab-dev/SnapClean-app/releases) · [Политика](https://vitalab-dev.github.io/snapclean-privacy/) |
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/vitalab-dev/auplayer-app/main/screenshots/02-player-light.jpg" width="23%" alt="AuPlayer — светлая тема" />
